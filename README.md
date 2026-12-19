@@ -4,8 +4,6 @@
 
 **API, сервисы, автоматизация. От бизнес-задачи до работающего кода.**
 
-Go · Java · Python &nbsp; / &nbsp; Linux inside 🐧
-
 </div>
 
 <br>
